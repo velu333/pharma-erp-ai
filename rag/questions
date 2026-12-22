@@ -1,0 +1,5 @@
+query = """
+    How do I extend the Tryton sale module
+    to add a purchase order reference field?
+    """ -- This has to be in search_test.py
+    
